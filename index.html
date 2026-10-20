@@ -5,32 +5,147 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Akshat Kumar | Home</title>
+    <style>
+        :root {
+            --background: #fff8ed;
+            --primary: #26345f;
+            --accent: #f0785a;
+            --text: #263238;
+            --surface: #ffffff;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 16px;
+            line-height: 1.7;
+            color: var(--text);
+            background-color: var(--background);
+        }
+
+        header {
+            padding: 28px 20px;
+            color: #ffffff;
+            text-align: center;
+            background-color: var(--primary);
+            border-bottom: 6px solid var(--accent);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: clamp(2rem, 5vw, 3rem);
+        }
+
+        header hr,
+        main hr {
+            width: 64px;
+            margin: 18px auto;
+            border: 0;
+            border-top: 3px solid var(--accent);
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        nav a {
+            padding: 8px 14px;
+            color: #ffffff;
+            font-weight: bold;
+            text-decoration: none;
+            border: 1px solid rgba(255, 255, 255, 0.55);
+            border-radius: 20px;
+            transition: background-color 0.2s ease, color 0.2s ease;
+        }
+
+        nav a:hover,
+        nav a:focus-visible {
+            color: var(--primary);
+            background-color: #ffffff;
+        }
+
+        main {
+            width: min(800px, 90%);
+            margin: 44px auto;
+            padding: 32px;
+            background-color: var(--surface);
+            border-top: 5px solid var(--accent);
+            border-radius: 12px;
+            box-shadow: 0 8px 24px rgba(38, 52, 95, 0.12);
+        }
+
+        h2 {
+            color: var(--primary);
+        }
+
+        main h2:first-child {
+            margin-top: 0;
+            font-size: 2rem;
+        }
+
+        main h2:nth-of-type(2) {
+            color: #b64b37;
+        }
+
+        footer {
+            padding: 18px 20px;
+            color: #ffffff;
+            text-align: center;
+            background-color: var(--primary);
+            border-top: 4px solid var(--accent);
+        }
+
+        footer p {
+            margin: 0;
+        }
+
+
+        @media (max-width: 600px) {
+            main {
+                width: 92%;
+                margin: 24px auto;
+                padding: 24px 20px;
+            }
+        }
+    </style>
+    <script src="https://divonbriesen.github.io/teaching/tools/standards-check.js" defer></script>
     <script src="https://lint.page/kit/4d0fe3.js" crossorigin="anonymous"></script>
 
 </head>
 
 <body>
-    <headers>
+    <header>
         <h1>
             Akshat Kumar
         </h1>
         <hr>
-    </headers>
+        <nav>
+            <a href="itis3135/">ITIS3135 Site</a>
+            <a href="itis3135/mydesignfirm/index.html">Design Firm</a>
+
+        </nav>
+    </header>
     <main>
         <h2>
             Home
         </h2>
         <hr>
         <h2>About Me:</h2>
-        <pre>
+        <p>
             I am a student at the University of North Carolina at Charlotte. I am currently pursuing a
             degree in Computer Science and have a strong interest in web development and software engineering.
-        </pre>
+        </p>
     </main>
     <footer>
-        <hr>Designed by Akshat Kumar</hr>
+        <p>Designed by Akshat Kumar</p>
     </footer>
-    <script src="https://divonbriesen.github.io/teaching/tools/standards-check.js" defer></script>
 </body>
 
 </html>

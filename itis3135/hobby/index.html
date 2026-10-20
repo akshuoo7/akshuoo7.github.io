@@ -1,178 +1,26 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="A personal page about creative writing and fantasy worldbuilding.">
-  <title>Creative Writing &amp; Fantasy Worldbuilding ✦ What</title>
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <style>
-    :root {
-      --forest: #173b32;
-      --forest-light: #315f4d;
-      --cream: #f5f2e8;
-      --paper: #fffdf5;
-      --ink: #23352f;
-      --muted: #52665c;
-      --sage: #e0e9dd;
-      --lavender: #e9e4f1;
-      --gold: #e9c978;
-      --border: #c6d2c4;
-      --shadow: 0 8px 24px rgba(23, 59, 50, 0.10);
-    }
-
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body {
-      margin: 0;
-      color: var(--ink);
-      background: var(--cream);
-      font-family: "Trebuchet MS", Arial, sans-serif;
-      line-height: 1.65;
-    }
-    a { color: #245d4a; text-underline-offset: 0.2em; }
-    a:hover, a:focus-visible { color: #704c8d; }
-    :focus-visible { outline: 3px solid #b07b2c; outline-offset: 3px; }
-
-    .site-header {
-      color: var(--paper);
-      background:
-        linear-gradient(90deg, rgba(18, 49, 41, .98), rgba(18, 49, 41, .90)),
-        var(--forest);
-      border-bottom: 5px solid var(--gold);
-    }
-    .header-inner {
-      max-width: 1180px;
-      margin: 0 auto;
-      padding: 1.2rem 1.25rem 1rem;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 1.5rem;
-      flex-wrap: wrap;
-    }
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: .9rem;
-      min-width: 250px;
-    }
-    .brand-mark { font-size: 2.7rem; color: var(--gold); line-height: 1; }
-    h1, h2, h3, .tagline, blockquote {
-      font-family: Georgia, serif;
-    }
-    h1 { font-size: clamp(1.65rem, 3.5vw, 2.4rem); line-height: 1.15; margin: 0; }
-    .tagline { margin: .25rem 0 0; color: #e8d8a5; font-style: italic; }
-    nav { width: 100%; }
-    nav ul {
-      list-style: none;
-      display: flex;
-      flex-wrap: wrap;
-      gap: .55rem;
-      margin: .35rem 0 0;
-      padding: 0;
-    }
-    nav button {
-      border: 1px solid rgba(255,255,255,.32);
-      border-radius: 999px;
-      background: transparent;
-      color: var(--paper);
-      font: inherit;
-      padding: .5rem .95rem;
-      cursor: pointer;
-    }
-    nav button:hover, nav button[aria-current="page"] {
-      color: var(--forest);
-      background: var(--gold);
-      border-color: var(--gold);
-    }
-
-    main { max-width: 1180px; margin: 0 auto; padding: 2rem 1.25rem 3rem; }
-    .page-heading { text-align: center; margin: 0 auto 1.7rem; }
-    .page-heading .ornament { color: #98732a; font-size: 1.4rem; letter-spacing: .45rem; }
-    h2 { color: var(--forest); font-size: clamp(2rem, 4vw, 2.8rem); margin: .1rem 0 .2rem; }
-    .page-heading p { color: var(--muted); font-family: Georgia, serif; font-style: italic; margin: 0; }
-    section[hidden] { display: none; }
-    .content-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 1.4rem;
-      align-items: start;
-    }
-    .panel {
-      padding: 1.2rem 1.3rem;
-      border: 1px solid var(--border);
-      border-radius: 1rem;
-      background: var(--paper);
-      box-shadow: var(--shadow);
-    }
-    .panel.sage { background: var(--sage); }
-    .panel.lavender { background: var(--lavender); border-color: #d6cde5; }
-    h3 { color: var(--forest); font-size: 1.35rem; margin: 0 0 .55rem; }
-    p { margin: .45rem 0 .8rem; }
-    ul, ol { padding-left: 1.35rem; }
-    li { margin: .3rem 0; }
-    figure { margin: 0; }
-    figure img {
-      display: block;
-      width: 100%;
-      height: auto;
-      max-height: 420px;
-      object-fit: cover;
-      border-radius: .75rem;
-      border: 1px solid var(--border);
-    }
-    figcaption { font-weight: bold; text-align: center; margin-top: .65rem; }
-    .ai-note { font-size: .91rem; color: var(--muted); font-style: italic; margin-top: .35rem; }
-    blockquote {
-      border-left: 4px solid var(--gold);
-      margin: .8rem 0;
-      padding: .25rem 0 .25rem 1rem;
-      color: var(--forest);
-      font-size: 1.2rem;
-      font-style: italic;
-    }
-    .pill-list { display: flex; flex-wrap: wrap; gap: .5rem; padding: 0; list-style: none; }
-    .pill-list li { background: #d5e1d3; border: 1px solid #b8cbb7; border-radius: 999px; padding: .25rem .7rem; }
-    .site-footer {
-      background: var(--forest);
-      color: var(--paper);
-      padding: 1.5rem 1.25rem;
-      border-top: 5px solid var(--gold);
-    }
-    .footer-inner {
-      max-width: 1180px; margin: 0 auto;
-      display: flex; flex-wrap: wrap; align-items: center;
-      justify-content: space-between; gap: 1rem;
-    }
-    .site-footer a { color: #f5dfa0; }
-    .validation-links { display: flex; flex-wrap: wrap; gap: .75rem; }
-    .validation-links a { border: 1px solid #b9d1c0; border-radius: .4rem; padding: .35rem .65rem; text-decoration: none; }
-    .small { font-size: .92rem; }
-    .sr-only {
-      position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
-      overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
-    }
-    @media (max-width: 720px) {
-      .content-grid { grid-template-columns: 1fr; }
-      .header-inner { align-items: flex-start; }
-      nav button { padding: .45rem .75rem; }
-      main { padding-top: 1.4rem; }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      html { scroll-behavior: auto; }
-      *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
-    }
-  </style>
+  <meta name="description" content="A personal page about creative writing.">
+  <title>Creative Writing ✦ hobby</title>
+  <link rel="icon" href="/favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=UnifrakturCook:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
+
 <body>
   <header class="site-header">
     <div class="header-inner">
       <div class="brand">
         <span class="brand-mark" aria-hidden="true">✧</span>
         <div>
-          <h1>Creative Writing &amp; Fantasy Worldbuilding</h1>
-          <p class="tagline">Dream ✦ Write ✦ Build</p>
+          <h1>Creative Writing</h1>
+          <p class="tagline">Stories today ✦ Worlds tomorrow</p>
         </div>
       </div>
       <nav aria-label="Hobby section navigation">
@@ -190,19 +38,20 @@
   </header>
 
   <main id="main-content">
-    <p id="section-status" class="sr-only" aria-live="polite">What section selected.</p>
+
+    <!-- What Section -->
 
     <section id="what" aria-labelledby="what-heading">
       <div class="page-heading">
         <div class="ornament" aria-hidden="true">── ✦ ──</div>
         <h2 id="what-heading">What</h2>
-        <p>Stories today ✦ Worlds tomorrow</p>
       </div>
       <div class="content-grid">
         <div class="panel">
           <h3>Welcome to My Creative World</h3>
-          <p>Creative writing and fantasy worldbuilding let me turn ideas into stories, characters, and places that feel like they could exist beyond the page. I enjoy imagining different realms, cultures, histories, and rules for magic, then connecting those details into one believable world.</p>
-          <p>For me, it is a mix of creativity and planning. A small idea can grow into a character's backstory, a conflict between kingdoms, or an entire history that shapes the story.</p>
+          <p>Creative writing and fantasy worldbuilding allow me to turn my imagination into stories, characters, and
+            entire fictional worlds. I enjoy thinking about how different places work, how their histories shape the
+            present, and how characters make decisions that affect the story.</p>
           <div class="panel sage">
             <h3>What I Enjoy Most</h3>
             <ul>
@@ -212,97 +61,367 @@
             </ul>
           </div>
         </div>
-        <figure class="panel">
-          <img src="images/fantasy-landscape.jpg" alt="A fantasy castle on a green cliff above a winding river, surrounded by mountains at sunset" width="543" height="376">
-          <figcaption>A glimpse of an imagined fantasy world</figcaption>
-          <p class="ai-note">AI image prompt: “A cinematic fantasy landscape with a medieval castle on a cliff, a winding river, distant mountains, and warm sunset light; painterly realism, detailed but natural colors.”</p>
-        </figure>
+        <div class="panel">
+          <figure>
+            <img src="images/fantasy-landscape.jpg"
+              alt="A fantasy castle on a green cliff above a winding river, surrounded by mountains at sunset"
+              width="543" height="376">
+            <figcaption>A glimpse of an imagined fantasy world</figcaption>
+          </figure>
+          <p class="ai-note">AI image prompt: “A cinematic fantasy landscape with a medieval castle on a cliff, a
+            winding river, distant mountains, and warm sunset light; painterly realism, detailed but natural colors.”
+          </p>
+        </div>
+
+        <div class="panel sage">
+          <h3>What I Learn</h3>
+          <ul>
+            <li>How to organize complicated information.</li>
+            <li>How to consider a situation from another perspective.</li>
+            <li>How revision can make an idea stronger.</li>
+          </ul>
+        </div>
         <div class="panel lavender">
-          <h3>Ideas I Am Exploring</h3>
+          <h3>What Makes It Worthwhile</h3>
+          <p>There is satisfaction in seeing scattered notes become a connected world. Characters become more meaningful
+            when their choices have consequences, and a setting becomes memorable when its details support the story.
+          </p>
+          <blockquote>Every finished paragraph is a small step toward a bigger imagined world.</blockquote>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- Who Section -->
+    <section id="who" aria-labelledby="who-heading" hidden>
+      <div class="page-heading">
+        <div class="ornament" aria-hidden="true">── ✦ ──</div>
+        <h2 id="who-heading">Who</h2>
+      </div>
+      <div class="content-grid">
+        <div class="panel">
+          <h3>About Me</h3>
+          <p>I am a creative person who enjoys imagining stories that reach beyond everyday life. Fantasy gives me room
+            to explore unusual places, difficult choices, and characters who grow through challenges.</p>
+          <p>I like the balance between open-ended imagination and organizing the details so a story stays consistent.
+          </p>
+        </div>
+        <div class="panel">
+          <figure><img src="images/fantasy-landscape.jpg" alt="A distant castle overlooking a fantastical valley"
+              width="543" height="376">
+            <figcaption>The kind of setting that inspires me</figcaption>
+          </figure>
+          <p class="ai-note">AI image prompt: “A cinematic fantasy landscape with a medieval castle on a cliff, a
+            winding river, distant mountains, and warm sunset light; painterly realism, detailed but natural colors.”
+          </p>
+        </div>
+
+        <div class="panel sage">
+          <h3>My Creative Roles</h3>
+          <ul>
+            <li><strong>Writer:</strong> shaping scenes and dialogue.</li>
+            <li><strong>Worldbuilder:</strong> developing geography, culture, and history.</li>
+            <li><strong>Editor:</strong> checking continuity and improving clarity.</li>
+          </ul>
+        </div>
+        <div class="panel lavender">
+          <h3>What I Bring to a Story</h3>
+          <p>Curiosity helps me ask questions about how a world works. Patience helps me revise ideas, and imagination
+            helps me consider more than one possible answer.</p>
+          <p>I want the setting and characters to support each other instead of feeling like separate pieces.</p>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- When Section -->
+    <section id="when" aria-labelledby="when-heading" hidden>
+      <div class="page-heading">
+        <div class="ornament" aria-hidden="true">── ✦ ──</div>
+        <h2 id="when-heading">When</h2>
+      </div>
+      <div class="content-grid">
+        <div class="panel">
+
+          <h3>When Ideas Strike</h3>
+          <p>Creative ideas do not always come at a planned time. Sometimes an interesting question,
+            a scene, or a character idea can inspire me to think about a story.
+            I can save these ideas and return to them when I have time to develop them further.</p>
+        </div>
+        <div class="panel">
+          <figure><img src="images/fantasy-landscape.jpg"
+              alt="A peaceful fantasy valley at sunset, suggesting a quiet time to write" width="543" height="376">
+            <figcaption>A calm scene for a writing session</figcaption>
+          </figure>
+          <p class="ai-note">AI image prompt: “A cinematic fantasy landscape with a medieval castle on a cliff, a
+            winding river, distant mountains, and warm sunset light; painterly realism, detailed but natural colors.”
+          </p>
+        </div>
+
+        <div class="panel">
+          <h3>My Best Writing Times</h3>
+          <p>Quiet periods work best because I can focus on one idea without constantly switching tasks. I try to use
+            short sessions for brainstorming and longer sessions for drafting.</p>
+          <p>There is no perfect hour for everyone; the most useful time is one I can return to regularly.</p>
+        </div>
+
+        <div class="panel sage">
+          <h3>A Simple Weekly Rhythm</h3>
+          <ul>
+            <li><strong>Brainstorm:</strong> collect ideas and questions.</li>
+            <li><strong>Draft:</strong> write a scene without over-editing.</li>
+            <li><strong>Review:</strong> revisit notes and fix inconsistencies.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Where Section -->
+    <section id="where" aria-labelledby="where-heading" hidden>
+      <div class="page-heading">
+        <div class="ornament" aria-hidden="true">── ✦ ──</div>
+        <h2 id="where-heading">Where</h2>
+      </div>
+      <div class="content-grid where-grid">
+        <div class="where-left-column">
+          <div class="panel">
+            <h3>My Writing Space</h3>
+            <p>A comfortable desk, a notebook, and fewer distractions make it easier to focus. I can work digitally when
+              organizing large notes and on paper when I want to sketch a quick idea.</p>
+            <p>The space does not need to be fancy; it just needs to make it easy to begin.</p>
+          </div>
+          <div class="panel sage">
+            <h3>Where I Find Inspiration</h3>
+            <ul>
+              <li>Books, movies, and games with interesting worlds.</li>
+              <li>Nature, architecture, and art for visual ideas.</li>
+              <li>History and culture for realistic details.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="panel">
+          <figure><img src="images/fantasy-landscape.jpg"
+              alt="A fantasy castle and mountain valley that could be used as a setting reference" width="543"
+              height="376">
+            <figcaption>A reference for a setting I might write</figcaption>
+          </figure>
+          <p class="ai-note">AI image prompt: “A cinematic fantasy landscape with a medieval castle on a cliff, a
+            winding river, distant mountains, and warm sunset light; painterly realism, detailed but natural colors.”
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- How Section -->
+    <section id="how" aria-labelledby="how-heading" hidden>
+      <div class="page-heading">
+        <div class="ornament" aria-hidden="true">── ✦ ──</div>
+        <h2 id="how-heading">How</h2>
+      </div>
+      <div class="content-grid">
+        <div class="panel">
+          <h3>My Process</h3>
+          <p>I usually start with a question, an image, or a character. Then I write down what I know, and the general
+            direction I want to take the story.</p>
+        </div>
+        <div class="panel">
+          <figure><img src="images/fantasy-landscape.jpg"
+              alt="A detailed fantasy landscape used as an example of visual inspiration" width="543" height="376">
+            <figcaption>One image can lead to many questions</figcaption>
+          </figure>
+          <p class="ai-note">AI image prompt: “A cinematic fantasy landscape with a medieval castle on a cliff, a
+            winding river, distant mountains, and warm sunset light; painterly realism, detailed but natural colors.”
+          </p>
+        </div>
+
+        <div class="panel sage">
+          <h3>Four Useful Steps</h3>
           <ol>
-            <li>A fantasy novel with several realms and ancient rivalries.</li>
-            <li>World histories that explain why different groups disagree.</li>
-            <li>Character backstories that connect personal choices to larger events.</li>
+            <li>Capture the initial idea.</li>
+            <li>Ask questions about characters and setting.</li>
+            <li>Connect the details to a conflict or goal.</li>
+            <li>Review the draft for consistency.</li>
           </ol>
         </div>
-        <div class="panel sage">
-          <h3>The Big Picture</h3>
-          <p>Worldbuilding is not only about making a map. It is about deciding how people live, what they value, what they fear, and how the setting changes their choices.</p>
-          <blockquote>“A story becomes a world when its details feel connected.”</blockquote>
+        <div class="panel lavender">
+          <h3>Tools I Can Use</h3>
+          <ul>
+            <li>A notebook for quick ideas and sketches.</li>
+            <li>A document or spreadsheet for character and place notes.</li>
+            <li>A timeline or map to keep events and geography consistent.</li>
+          </ul>
+          <p>The tool matters less than having a system I will actually use.</p>
         </div>
+
       </div>
     </section>
 
-    <section id="who" aria-labelledby="who-heading" hidden>
-      <div class="page-heading"><div class="ornament" aria-hidden="true">── ✦ ──</div><h2 id="who-heading">Who</h2><p>The writer behind the worlds</p></div>
-      <div class="content-grid">
-        <div class="panel"><h3>About Me</h3><p>I am a creative person who enjoys imagining stories that reach beyond everyday life. Fantasy gives me room to explore unusual places, difficult choices, and characters who grow through challenges.</p><p>I like the balance between open-ended imagination and organizing the details so a story stays consistent.</p></div>
-        <figure class="panel"><img src="images/fantasy-landscape.jpg" alt="A distant castle overlooking a fantastical valley" width="543" height="376"><figcaption>The kind of setting that inspires me</figcaption><p class="ai-note">AI image prompt: “A cinematic fantasy landscape with a medieval castle on a cliff, a winding river, distant mountains, and warm sunset light; painterly realism, detailed but natural colors.”</p></figure>
-        <div class="panel sage"><h3>My Creative Roles</h3><ul><li><strong>Writer:</strong> shaping scenes and dialogue.</li><li><strong>Worldbuilder:</strong> developing geography, culture, and history.</li><li><strong>Editor:</strong> checking continuity and improving clarity.</li></ul></div>
-        <div class="panel lavender"><h3>What I Bring to a Story</h3><p>Curiosity helps me ask questions about how a world works. Patience helps me revise ideas, and imagination helps me consider more than one possible answer.</p><p>I want the setting and characters to support each other instead of feeling like separate pieces.</p></div>
-      </div>
-    </section>
-
-    <section id="when" aria-labelledby="when-heading" hidden>
-      <div class="page-heading"><div class="ornament" aria-hidden="true">── ✦ ──</div><h2 id="when-heading">When</h2><p>Finding time for a little imagination</p></div>
-      <div class="content-grid">
-        <div class="panel"><h3>My Best Writing Times</h3><p>Quiet periods work best because I can focus on one idea without constantly switching tasks. I try to use short sessions for brainstorming and longer sessions for drafting.</p><p>There is no perfect hour for everyone; the most useful time is one I can return to regularly.</p></div>
-        <figure class="panel"><img src="images/fantasy-landscape.jpg" alt="A peaceful fantasy valley at sunset, suggesting a quiet time to write" width="543" height="376"><figcaption>A calm scene for a writing session</figcaption><p class="ai-note">AI image prompt: “A cinematic fantasy landscape with a medieval castle on a cliff, a winding river, distant mountains, and warm sunset light; painterly realism, detailed but natural colors.”</p></figure>
-        <div class="panel sage"><h3>A Simple Weekly Rhythm</h3><ul><li><strong>Brainstorm:</strong> collect ideas and questions.</li><li><strong>Draft:</strong> write a scene without over-editing.</li><li><strong>Review:</strong> revisit notes and fix inconsistencies.</li></ul></div>
-        <div class="panel lavender"><h3>Seasonal Inspiration</h3><p>Rainy afternoons can suit mysterious scenes, autumn can inspire ancient forests, and summer evenings can suggest journeys or festivals. These are creative prompts, not rules.</p><p>If I feel stuck, changing the imagined season or weather can help me see a scene differently.</p></div>
-      </div>
-    </section>
-
-    <section id="where" aria-labelledby="where-heading" hidden>
-      <div class="page-heading"><div class="ornament" aria-hidden="true">── ✦ ──</div><h2 id="where-heading">Where</h2><p>Places that help ideas take shape</p></div>
-      <div class="content-grid">
-        <div class="panel"><h3>My Writing Space</h3><p>A comfortable desk, a notebook, and fewer distractions make it easier to focus. I can work digitally when organizing large notes and on paper when I want to sketch a quick idea.</p><p>The space does not need to be fancy; it just needs to make it easy to begin.</p></div>
-        <figure class="panel"><img src="images/fantasy-landscape.jpg" alt="A fantasy castle and mountain valley that could be used as a setting reference" width="543" height="376"><figcaption>A reference for a setting I might write</figcaption><p class="ai-note">AI image prompt: “A cinematic fantasy landscape with a medieval castle on a cliff, a winding river, distant mountains, and warm sunset light; painterly realism, detailed but natural colors.”</p></figure>
-        <div class="panel sage"><h3>Places Inside a Story</h3><ul><li><strong>Settlements:</strong> villages, cities, and hidden communities.</li><li><strong>Wild places:</strong> forests, mountains, deserts, and seas.</li><li><strong>Important sites:</strong> libraries, ruins, temples, and fortresses.</li></ul></div>
-        <div class="panel lavender"><h3>Questions for Every Location</h3><p>Who lives here? What resources do they depend on? What makes travel difficult? What stories do local people tell about the place?</p><p>Answering questions like these makes a location more than a name on a map.</p></div>
-      </div>
-    </section>
-
-    <section id="how" aria-labelledby="how-heading" hidden>
-      <div class="page-heading"><div class="ornament" aria-hidden="true">── ✦ ──</div><h2 id="how-heading">How</h2><p>From a spark to a setting</p></div>
-      <div class="content-grid">
-        <div class="panel"><h3>My Process</h3><p>I usually start with a question, an image, or a character. Then I write down what I know, what I still need to decide, and how each detail might affect the story.</p><p>I do not need to solve every worldbuilding question before writing; some answers become clearer while drafting.</p></div>
-        <figure class="panel"><img src="images/fantasy-landscape.jpg" alt="A detailed fantasy landscape used as an example of visual inspiration" width="543" height="376"><figcaption>One image can lead to many questions</figcaption><p class="ai-note">AI image prompt: “A cinematic fantasy landscape with a medieval castle on a cliff, a winding river, distant mountains, and warm sunset light; painterly realism, detailed but natural colors.”</p></figure>
-        <div class="panel sage"><h3>Four Useful Steps</h3><ol><li>Capture the initial idea.</li><li>Ask questions about characters and setting.</li><li>Connect the details to a conflict or goal.</li><li>Review the draft for consistency.</li></ol></div>
-        <div class="panel lavender"><h3>Tools I Can Use</h3><ul><li>A notebook for quick ideas and sketches.</li><li>A document or spreadsheet for character and place notes.</li><li>A timeline or map to keep events and geography consistent.</li></ul><p>The tool matters less than having a system I will actually use.</p></div>
-      </div>
-    </section>
-
+    <!-- Why Section -->
     <section id="why" aria-labelledby="why-heading" hidden>
-      <div class="page-heading"><div class="ornament" aria-hidden="true">── ✦ ──</div><h2 id="why-heading">Why</h2><p>Why I keep returning to stories</p></div>
+      <div class="page-heading">
+        <div class="ornament" aria-hidden="true">── ✦ ──</div>
+        <h2 id="why-heading">Why</h2>
+      </div>
       <div class="content-grid">
-        <div class="panel"><h3>Creative Freedom</h3><p>Fantasy worldbuilding lets me explore “what if?” questions and imagine different ways people could live. I can create new rules while still thinking about believable consequences.</p><p>That freedom makes even a small story idea feel full of possibilities.</p></div>
-        <figure class="panel"><img src="images/fantasy-landscape.jpg" alt="A fantasy landscape with mountains and a castle, representing imaginative possibilities" width="543" height="376"><figcaption>A reminder that every world starts with an idea</figcaption><p class="ai-note">AI image prompt: “A cinematic fantasy landscape with a medieval castle on a cliff, a winding river, distant mountains, and warm sunset light; painterly realism, detailed but natural colors.”</p></figure>
-        <div class="panel sage"><h3>What I Learn</h3><ul><li>How to organize complicated information.</li><li>How to consider a situation from another perspective.</li><li>How revision can make an idea stronger.</li></ul></div>
-        <div class="panel lavender"><h3>What Makes It Worthwhile</h3><p>There is satisfaction in seeing scattered notes become a connected world. Characters become more meaningful when their choices have consequences, and a setting becomes memorable when its details support the story.</p><blockquote>Every finished paragraph is a small step toward a bigger imagined world.</blockquote></div>
+        <div class="panel">
+          <h3>Creative Freedom</h3>
+          <p>I enjoy creative writing because it gives me the freedom to explore ideas that would not be possible in
+            everyday life. I can imagine different worlds, create their rules, and explore how people respond to
+            challenges and difficult choices.</p>
+          <p>I also enjoy seeing separate ideas become part of one connected story. Developing a character, building a
+            setting, and figuring out how events affect each other makes the creative process interesting to me. The
+            hobby gives me a way to use my imagination while practicing patience, organization, and problem-solving.</p>
+        </div>
+        <div class="panel">
+          <figure><img src="images/fantasy-landscape.jpg"
+              alt="A fantasy landscape with mountains and a castle, representing imaginative possibilities" width="543"
+              height="376">
+            <figcaption>A reminder that every world starts with an idea</figcaption>
+          </figure>
+          <p class="ai-note">AI image prompt: “A cinematic fantasy landscape with a medieval castle on a cliff, a
+            winding river, distant mountains, and warm sunset light; painterly realism, detailed but natural colors.”
+          </p>
+        </div>
+
       </div>
     </section>
 
+    <!-- AI Prompts Section -->
     <section id="ai-prompts" aria-labelledby="ai-prompts-heading" hidden>
-      <div class="page-heading"><div class="ornament" aria-hidden="true">── ✦ ──</div><h2 id="ai-prompts-heading">AI Prompts</h2><p>Transparent notes about AI assistance</p></div>
+      <div class="page-heading">
+        <div class="ornament" aria-hidden="true">── ✦ ──</div>
+        <h2 id="ai-prompts-heading">AI Prompts</h2>
+      </div>
+
       <div class="content-grid">
-        <div class="panel"><h3>Image Prompt Used</h3><p>The fantasy landscape illustration was generated with this prompt:</p><blockquote>“A cinematic fantasy landscape with a medieval castle on a cliff, a winding river, distant mountains, and warm sunset light; painterly realism, detailed but natural colors.”</blockquote><p>The image is illustrative rather than a depiction of a real location.</p></div>
-        <div class="panel sage"><h3>How AI Helped</h3><p>AI was used to create the fantasy landscape image and to help scaffold the initial HTML/CSS/JavaScript structure and sample wording for this assignment.</p><p>I should review and personalize the writing, test the navigation, and validate the final page before submitting it.</p></div>
-        <div class="panel lavender"><h3>Accessibility and Accuracy</h3><p>Image alt text describes the meaningful visual content. Navigation uses real buttons, selected state is announced, and the layout adapts for smaller screens.</p><p>These are implementation goals, not proof that the page has passed an external validator.</p></div>
-        <div class="panel"><h3>Prompts for Future Brainstorming</h3><ul><li>“Suggest five questions that would make a fantasy kingdom feel distinct.”</li><li>“Help me check a fictional timeline for contradictions without rewriting my style.”</li><li>“Give me three possible cultural traditions and explain how geography might influence each.”</li></ul></div>
+
+        <!-- How AI Helped -->
+        <div class="panel sage">
+          <h3>How AI Helped</h3>
+          <p>
+            AI served as a helper for brainstorming, image creation, code
+            organization, and design ideas. I used it to explore possible
+            topics for my sections, generate a fantasy landscape image,
+            understand how to organize my HTML and CSS, and choose colors
+            that fit the theme of creative writing and fantasy worldbuilding.
+            I reviewed the suggestions and used the ones that fit my website.
+          </p>
+        </div>
+
+        <!-- Image Creation -->
+        <div class="panel">
+          <h3>Image Creation</h3>
+          <p>
+            The fantasy landscape illustration was generated with this prompt:
+          </p>
+          <blockquote>
+            A cinematic fantasy landscape with a medieval castle on a cliff,
+            a winding river, distant mountains, and warm sunset light;
+            painterly realism, detailed but natural colors.
+          </blockquote>
+          <p>
+            I used the generated image to support the fantasy worldbuilding
+            theme of my website. It is an illustration rather than a depiction
+            of a real location.
+          </p>
+        </div>
+
+        <!-- Brainstorming and Code Organization -->
+        <div class="panel">
+          <h3>Brainstorming and Code Organization</h3>
+
+          <h4>Brainstorming</h4>
+          <p><strong>Prompt used:</strong></p>
+          <blockquote>
+            I am creating a hobby website about creative writing and fantasy
+            worldbuilding. The website has seven sections: What, Who, When,
+            Where, How, Why, and AI Prompts. Suggest ideas for what I could
+            include in each section to explain my hobby, writing process,
+            and interest in creating fictional worlds. Give me specific
+            topics and examples that I can personalize.
+          </blockquote>
+          <p>
+            I used the suggestions to brainstorm topics and decide what
+            information to include in each section.
+          </p>
+
+          <h4>Code Organization</h4>
+          <p><strong>Prompt used:</strong></p>
+          <blockquote>
+            Review my HTML and CSS code for my creative writing hobby website.
+            Check whether any required elements from my assignment instructions
+            are missing. [Code]
+          </blockquote>
+          <p>
+            I used AI to help review my code, understand its structure, and
+            identify ways to simplify and organize it.
+          </p>
+        </div>
+
+
+        <!-- Design Ideas and Adjustments -->
+        <div class="panel lavender">
+          <h3>Design Ideas and Adjustments</h3>
+
+          <h4>Design Assistance</h4>
+          <p><strong>Prompt used:</strong></p>
+          <blockquote>
+            Suggest color schemes, fonts, and design styles that fit a website
+            about creative writing and fantasy worldbuilding. I want the website
+            to feel imaginative and elegant while remaining readable and easy
+            to navigate. Explain which colors would work well for the header,
+            background, content panels, headings, and decorative accents.
+          </blockquote>
+
+          <p>
+            I also used Microsoft Copilot to help make final design adjustments:
+          </p>
+          <ul>
+            <li>
+              “Help me change the background color of the site-header to be
+              more reddish.”
+            </li>
+            <li>
+              “My site-header and site-footer are different colors. Help me
+              make them consistent using my header color.”
+            </li>
+            <li>
+              “Give me possible changes to my footer-inner color scheme.”
+            </li>
+          </ul>
+
+          <p>
+            These suggestions helped me adjust the site's colors and make the
+            header and footer look more consistent with the overall design.
+          </p>
+        </div>
+
       </div>
     </section>
+
   </main>
 
   <footer class="site-footer">
     <div class="footer-inner">
-      <p><strong>Dream ✦ Write ✦ Build</strong><br><span class="small">Creative Writing &amp; Fantasy Worldbuilding</span></p>
-      <div class="validation-links" aria-label="Validation links">
-        <a href="https://validator.w3.org/nu/" target="_blank" rel="noopener noreferrer">HTML Validator</a>
-        <a href="https://jigsaw.w3.org/css-validator/" target="_blank" rel="noopener noreferrer">CSS Validator</a>
-        <a href="https://wave.webaim.org/" target="_blank" rel="noopener noreferrer">Accessibility Checker</a>
-      </div>
-      <p class="small">Design by <a href="../akshatdesignfirm.com/">Akshat Kumar’s Design Firm</a><br>UNC Charlotte · ITIS 3135</p>
+      <p><strong>Dream ✦ Write ✦ Build</strong><br><span class="small">Creative Writing &amp; Fantasy
+          Worldbuilding</span></p>
+      <nav class="validation-links" aria-label="Validation links">
+        <!-- validator links -->
+        <a href="https://validator.w3.org/nu/?doc=https%3A%2F%2Fwebpages.charlotte.edu%2Fakumar59%2Fitis3135%2Fhobby%2F"
+          target="_blank" rel="noopener noreferrer">HTML Validator</a>
+        <a href="https://jigsaw.w3.org/css-validator/validator?uri=https%3A%2F%2Fwebpages.charlotte.edu%2Fakumar59%2Fitis3135%2Fhobby%2F&profile=css3svg&usermedium=all&warning=1&vextwarning=&lang=en"
+          target="_blank" rel="noopener noreferrer">CSS Validator</a>
+        <a href="https://wave.webaim.org/report#/https://webpages.charlotte.edu/akumar59/itis3135/hobby/index.html"
+          target="_blank" rel="noopener noreferrer">Accessibility Checker</a>
+      </nav>
+
+      <p class="small">Design by <a
+          href="https://webpages.charlotte.edu/akumar59/itis3135/mydesignfirm/index.html">Akshat
+          Kumar’s Design Firm</a><br>UNC Charlotte · ITIS 3135</p>
+
     </div>
   </footer>
 
@@ -311,7 +430,7 @@
     const sectionButtons = document.querySelectorAll("[data-section]");
     const pageSections = document.querySelectorAll("main > section");
     const statusMessage = document.getElementById("section-status");
-    const siteName = "Creative Writing & Fantasy Worldbuilding";
+    const siteName = "Creative Writing";
 
     function showSection(sectionId) {
       const selectedSection = document.getElementById(sectionId);
@@ -340,8 +459,8 @@
       button.addEventListener("click", () => showSection(button.dataset.section));
     });
 
-    // The What/Home section is visible on first load.
     showSection("what");
   </script>
 </body>
+
 </html>
