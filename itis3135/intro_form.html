@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Akshat Kumar's Artistic Koala | ITIS3135 | Introduction Form</title>
+    <link rel="icon" href="../images/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="styles/default.css">
+    <style>
+        fieldset {
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 20px;
+            margin: 24px 0;
+        }
+
+        legend {
+            color: var(--primary);
+            font-weight: 700;
+            padding: 0 8px;
+        }
+
+        h3,
+        figcaption {
+            color: var(--primary);
+        }
+
+        label {
+            color: var(--primary);
+            font-weight: 600;
+        }
+
+        .course-entry {
+            border-bottom: 1px solid var(--border);
+            margin-bottom: 20px;
+            padding-bottom: 20px;
+        }
+
+        h4 {
+            color: var(--primary);
+        }
+
+        .form-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        #generatedOutput {
+            max-height: 400px;
+            overflow: auto;
+            white-space: pre-wrap;
+            /* White output area keeps generated text readable against the cream page surface. */
+            background-color: #ffffff;
+            border: 1px solid var(--border);
+            border-radius: 6px;
+            padding: 12px;
+            margin: 12px 0 0;
+        }
+    </style>
+    <script src="https://divonbriesen.github.io/teaching/tools/standards-check.js" defer></script>
+    <script src="https://lint.page/kit/4d0fe3.js" crossorigin="anonymous"></script>
+    <script src="scripts/introduction.js" defer></script>
+</head>
+
+<body>
+    <div data-include="components/header.html">
+        <h1>Akshat Kumar's Artistic Koala | ITIS3135</h1>
+    </div>
+    <main>
+        <h2>Introduction Form</h2>
+        <h3>Please Submit the Form Below.</h3>
+
+        <form id="form">
+            <fieldset>
+                <legend>Personal Information</legend>
+
+                <label for="firstName">First Name:</label>
+                <input type="text" id="firstName" name="firstName" value="Akshat" placeholder="Enter your first name"
+                    required>
+
+                <label for="middleName">Middle Name (optional):</label>
+                <input type="text" id="middleName" name="middleName" value="" placeholder="Enter your middle name">
+
+                <label for="nickname">Nickname/Preferred Name (optional):</label>
+                <input type="text" id="nickname" name="nickname" value="" placeholder="Enter a preferred name">
+
+                <label for="lastName">Last Name:</label>
+                <input type="text" id="lastName" name="lastName" value="Kumar" placeholder="Enter your last name"
+                    required>
+
+                <label for="acknowledgment">Acknowledgment Statement:</label>
+                <textarea id="acknowledgment" name="acknowledgment" placeholder="Enter your acknowledgment"
+                    required>I understand that this is a public introduction and have included only information I am comfortable sharing.</textarea>
+
+                <label for="acknowledgmentDate">Acknowledgment Date:</label>
+                <input type="text" id="acknowledgmentDate" name="acknowledgmentDate" value="December 11, 2026"
+                    placeholder="Example: December 11, 2026" required>
+
+                <label for="adjectives">Mascot Adjective:</label>
+                <input type="text" id="adjectives" name="adjectives" value="Artistic"
+                    placeholder="Enter a mascot adjective" required>
+
+                <label for="animal">Mascot Animal:</label>
+                <input type="text" id="animal" name="animal" value="Koala" placeholder="Enter a mascot animal" required>
+
+                <label for="prettyNameDivider">Divider:</label>
+                <input type="text" id="prettyNameDivider" name="prettyNameDivider" value="|"
+                    placeholder="Example: ~, |, or ♥" required>
+            </fieldset>
+
+            <fieldset>
+                <legend>Picture</legend>
+                <figure>
+                    <img id="picturePreview" src="images/profile.jpg" alt="Akshat Kumar Picture">
+                    <figcaption>Akshat Kumar Picture</figcaption>
+                </figure>
+                <label for="picture">Upload a Picture (optional):</label>
+                <input type="file" id="picture" name="picture" accept="image/*">
+                <p>The default image is <strong>images/profile.jpg</strong>.</p>
+
+                <label for="pictureAlt">Picture Alt Text:</label>
+                <input type="text" id="pictureAlt" name="pictureAlt" value="Akshat Kumar Picture"
+                    placeholder="Describe the picture" required>
+
+                <label for="caption">Picture Caption:</label>
+                <input type="text" id="caption" name="caption" value="Akshat Kumar Picture"
+                    placeholder="Enter a picture caption" required>
+            </fieldset>
+
+            <fieldset>
+                <legend>Personal Statement and Background</legend>
+                <label for="statement">Personal Statement:</label>
+                <textarea id="statement" name="statement" placeholder="Enter your personal statement"
+                    required>Hey everyone, my name is Akshat Kumar, and I am 21 years old. I transferred here from Wake Tech Community College, and this is my second semester here studying computer science. I enjoy playing the drums, reading novels, and experimenting with gadgets.</textarea>
+
+                <label for="personalBackground">Personal Background:</label>
+                <textarea id="personalBackground" name="personalBackground"
+                    placeholder="Describe your personal background"
+                    required>I am from India, lived in Canada for 6 years and New Jersey for 4 years, and have been living in North Carolina for the past 7 years.</textarea>
+
+                <label for="professionalBackground">Professional Background:</label>
+                <textarea id="professionalBackground" name="professionalBackground"
+                    placeholder="Describe your professional background"
+                    required>My career goal is to work in web development with a focus on AI.</textarea>
+
+                <label for="academicBackground">Academic Background:</label>
+                <textarea id="academicBackground" name="academicBackground"
+                    placeholder="Describe your academic background"
+                    required>Double majoring in Computer Science and Artificial Intelligence, Class of 2027.</textarea>
+
+                <label for="primaryWorkComputer">Primary Work Computer:</label>
+                <textarea id="primaryWorkComputer" name="primaryWorkComputer"
+                    placeholder="Describe your primary work computer"
+                    required>MacBook Pro running macOS Sonoma 14.4.1.</textarea>
+
+                <label for="primaryWorkLocation">Primary Work Location:</label>
+                <textarea id="primaryWorkLocation" name="primaryWorkLocation"
+                    placeholder="Describe your primary work location" required>Home desk setup.</textarea>
+
+                <label for="alternateComputerLocation">Alternate Computer and Location:</label>
+                <textarea id="alternateComputerLocation" name="alternateComputerLocation"
+                    placeholder="Describe your alternate setup" required>Computers at the library.</textarea>
+            </fieldset>
+
+            <fieldset>
+                <legend>Courses</legend>
+                <div id="courses">
+                    <div class="course-entry">
+                        <h4>Course 1</h4>
+                        <label>Department:
+                            <input type="text" name="department" value="ITIS" placeholder="Department" required>
+                        </label>
+                        <label>Course Number:
+                            <input type="text" name="courseNumber" value="3135" placeholder="Course number" required>
+                        </label>
+                        <label>Course Title:
+                            <input type="text" name="courseTitle" value="Front-end Web Application Development"
+                                placeholder="Course title" required>
+                        </label>
+                        <label>Reason for Taking:
+                            <textarea name="reasonForTaking" placeholder="Why are you taking this course?"
+                                required>To master core web technologies and build modern interactive interfaces.</textarea>
+                        </label>
+                        <button type="button" class="remove-course">Delete Course</button>
+                    </div>
+                </div>
+                <button type="button" id="addCourse">Add Course</button>
+            </fieldset>
+
+            <fieldset>
+                <legend>Quote and Extras</legend>
+                <label for="quote">Quote:</label>
+                <textarea id="quote" name="quote" placeholder="Enter a quote"
+                    required>Sometimes life hits you in the head with a brick. Don’t lose faith.</textarea>
+
+                <label for="quoteAuthor">Quote Author:</label>
+                <input type="text" id="quoteAuthor" name="quoteAuthor" value="Steve Jobs"
+                    placeholder="Enter the quote author" required>
+
+                <label for="funnyItem">Funny Thing (optional):</label>
+                <textarea id="funnyItem" name="funnyItem" placeholder="Share a funny item"></textarea>
+
+                <label for="somethingToShare">Something to Share (optional):</label>
+                <textarea id="somethingToShare" name="somethingToShare"
+                    placeholder="Share something about yourself"></textarea>
+            </fieldset>
+
+            <fieldset>
+                <legend>Footer Links</legend>
+                <label for="linkCLT">CLT Web:</label>
+                <input type="url" id="linkCLT" name="linkCLT" value="https://webpages.charlotte.edu/akumar59/"
+                    placeholder="https://example.com" required>
+
+                <label for="linkGitHubIO">GitHub.io:</label>
+                <input type="url" id="linkGitHubIO" name="linkGitHubIO" value="https://akshuoo7.github.io/"
+                    placeholder="https://example.com" required>
+
+                <label for="linkGitHub">GitHub:</label>
+                <input type="url" id="linkGitHub" name="linkGitHub" value="https://github.com/akshuoo7"
+                    placeholder="https://example.com" required>
+
+                <label for="linkFCC">freeCodeCamp:</label>
+                <input type="url" id="linkFCC" name="linkFCC" value="https://www.freecodecamp.org/"
+                    placeholder="https://example.com" required>
+
+                <label for="linkCodecademy">Codecademy:</label>
+                <input type="url" id="linkCodecademy" name="linkCodecademy" value="https://www.codecademy.com/"
+                    placeholder="https://example.com" required>
+
+                <label for="linkLinkedIn">LinkedIn:</label>
+                <input type="url" id="linkLinkedIn" name="linkLinkedIn"
+                    value="https://www.linkedin.com/in/akshat-k-3ab1ab236/" placeholder="https://example.com" required>
+            </fieldset>
+
+            <div class="form-actions">
+                <button type="submit">Submit</button>
+                <button type="reset">Reset</button>
+                <button type="button" id="clearForm">Clear</button>
+                <button type="button" id="generateHtml">Generate HTML</button>
+                <button type="button" id="generateJson">Generate JSON</button>
+                <button type="button" id="generateXml">Generate XML</button>
+            </div>
+            <pre id="generatedOutput"></pre>
+        </form>
+    </main>
+    <div data-include="components/footer.html"></div>
+    <script src="scripts/include_components.js" defer></script>
+</body>
+
+</html>

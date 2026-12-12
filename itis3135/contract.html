@@ -1,14 +1,11 @@
----
-layout: null
----
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Akshat Kumar | Home</title>
-    <link rel="icon" href="hobby/images/favicon.ico" type="image/x-icon">
+    <title>Akshat Kumar's Artistic Koala | ITIS3135 | Contract</title>
+    <link rel="icon" href="../images/favicon.ico" type="image/x-icon">
     <link rel="stylesheet" href="styles/default.css">
     <script src="https://divonbriesen.github.io/teaching/tools/standards-check.js" defer></script>
     <script src="https://lint.page/kit/4d0fe3.js" crossorigin="anonymous"></script>
@@ -16,13 +13,15 @@ layout: null
 </head>
 
 <body>
-    <div id="header"></div>
+    <!-- These divs are include placeholders; data-include points to the shared fragments fetched by the component script. -->
+    <div data-include="components/header.html"></div>
     <main>
         <h2>
             Contract
         </h2>
         <p>
-            I, Akshat Kumar agree to abide by the terms of the course contract in my Fall 2026, ITIS3135, Front End Web
+            I, <a href="introduction.html">Akshat Kumar</a>, agree to abide by the terms of the course contract in my
+            Fall 2026, ITIS3135, Front End Web
             Application Development with my instructor, Professor D.I. von Briesen. </p>
         <p>
 
@@ -37,12 +36,12 @@ layout: null
             properly given credit and never from my classmates.
         </p>
         <p>
-            Signed: Akshat Kumar, 10/20/2026
+            Signed: <em>Akshat Kumar, 10/20/2026</em>
 
         </p>
     </main>
-    <div id="footer"></div>
-    <script src="components.js" defer></script>
+    <div data-include="components/footer.html"></div>
+    <script src="scripts/include_components.js" defer></script>
 </body>
 
 </html>

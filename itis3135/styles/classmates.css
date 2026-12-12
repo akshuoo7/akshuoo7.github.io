@@ -1,0 +1,135 @@
+h3,
+#yearbook-status,
+.classmate-mascot {
+    color: var(--primary);
+}
+
+.yearbook {
+    max-width: min(1120px, 94%);
+}
+
+.yearbook-controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.yearbook-controls label {
+    flex: 1 1 240px;
+    color: var(--primary);
+    font-weight: 600;
+}
+
+.yearbook-controls input,
+.yearbook-controls select {
+    max-width: 100%;
+}
+
+#spotlight {
+    margin: 24px 0 36px;
+    padding: 20px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    background-color: var(--background);
+}
+
+#spotlight-card .spotlight-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 24px;
+    max-width: none;
+    margin: 0;
+}
+
+#spotlight-card .classmate-picture,
+#spotlight-card .initials {
+    width: 32%;
+}
+
+#spotlight-card .classmate-details {
+    flex: 1;
+}
+
+#yearbook-cards {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.classmate-card {
+    flex: 1 1 190px;
+    max-width: 205px;
+    min-width: 0;
+    margin: 8px;
+    padding: 14px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    background-color: var(--background);
+    box-shadow: var(--shadow);
+}
+
+.classmate-picture,
+.initials {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    background-color: var(--surface);
+}
+
+.classmate-picture {
+    object-fit: cover;
+}
+
+.initials {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    color: var(--primary);
+    font-size: 2rem;
+    font-weight: 700;
+    text-align: center;
+}
+
+.classmate-details {
+    min-width: 0;
+}
+
+.classmate-name {
+    margin-top: 8px;
+    font-size: 1.05rem;
+}
+
+#spotlight-card .classmate-name {
+    margin-top: 0;
+}
+
+.classmate-card blockquote {
+    margin: 10px 0;
+    padding-left: 10px;
+    border-left: 3px solid var(--secondary);
+}
+
+.classmate-card cite {
+    display: block;
+    margin-top: 8px;
+}
+
+.classmate-date {
+    margin: 10px 0 0;
+    color: var(--muted);
+    font-size: 0.9rem;
+}
+
+#random-button {
+    margin-top: 12px;
+}
+
+@media (max-width: 600px) {
+    #spotlight-card .spotlight-card {
+        flex-direction: column;
+    }
+
+    #spotlight-card .classmate-picture,
+    #spotlight-card .initials {
+        width: 100%;
+    }
+}

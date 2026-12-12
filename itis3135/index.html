@@ -4,8 +4,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Akshat Kumar | Home</title>
-    <link rel="icon" href="hobby/images/favicon.ico" type="image/x-icon">
+    <title>Akshat Kumar's Artistic Koala | ITIS3135 | Home</title>
+    <link rel="icon" href="../images/favicon.ico" type="image/x-icon">
     <link rel="stylesheet" href="styles/default.css">
     <script src="https://divonbriesen.github.io/teaching/tools/standards-check.js" defer></script>
     <script src="https://lint.page/kit/4d0fe3.js" crossorigin="anonymous"></script>
@@ -13,30 +13,22 @@
 </head>
 
 <body>
-    <header>
-        <h1>
-            I am Akshat Kumar and this is my ITIS3135 First Course Page
-        </h1>
-        <nav>
-            <a href="index.html">Home</a> |
-            <a href="introduction.html">Introduction</a> |
-            <a href="contract.html">Contract</a> |
-            <a href="about.html">About</a>
-        </nav>
-
-    </header>
+    <!-- These divs are include placeholders; data-include points to the shared fragments fetched by the component script. -->
+    <div data-include="components/header.html"></div>
     <main>
         <h2>
             Home
         </h2>
-        <h2>About Me:</h2>
-        <p>
-            I am a student at the University of North Carolina at Charlotte. I am currently pursuing a
-            degree in Computer Science and have a strong interest in web development and software engineering.
-        </p>
+
+        <p>Welcome to my webpage for ITIS3135!</p>
+        <figure>
+            <img src="images/profile.jpg" alt="Portrait of Akshat Kumar">
+        </figure>
+        <a href="../akshatkumar.co/index.html">Design Firm</a>
+
     </main>
-    <div id="footer"></div>
-    <script src="components.js" defer></script>
+    <div data-include="components/footer.html"></div>
+    <script src="scripts/include_components.js" defer></script>
 </body>
 
 </html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Akshat Kumar's Artistic Koala | ITIS3135 | Class Yearbook</title>
+    <link rel="icon" href="../images/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="styles/default.css">
+    <link rel="stylesheet" href="styles/classmates.css">
+    <script src="https://divonbriesen.github.io/teaching/tools/standards-check.js" defer></script>
+    <script src="https://lint.page/kit/4d0fe3.js" crossorigin="anonymous"></script>
+    <script src="scripts/classmates.js" defer></script>
+</head>
+
+<body>
+    <div data-include="components/header.html"></div>
+    <main class="yearbook">
+        <h2>Class Yearbook</h2>
+        <p>
+            Meet the ITIS3135 class. This yearbook loads current introductions from the class server,
+            including classmates' photos, names, mascots, and favorite quotes.
+        </p>
+
+        <section id="spotlight" aria-labelledby="spotlight-heading">
+            <h3 id="spotlight-heading">Newest Arrival</h3>
+            <div id="spotlight-card"></div>
+            <button type="button" id="random-button" disabled>Meet Someone New</button>
+        </section>
+
+        <section aria-labelledby="everyone-heading">
+            <h3 id="everyone-heading">Everyone in the Class</h3>
+            <div class="yearbook-controls">
+                <label for="yearbook-search">
+                    Search names, mascots, or quotes
+                    <input id="yearbook-search" type="search" placeholder="e.g. Beaver">
+                </label>
+                <label for="yearbook-sort">
+                    Sort by
+                    <select id="yearbook-sort">
+                        <option value="last">Last name (A–Z)</option>
+                        <option value="first">First name (A–Z)</option>
+                        <option value="mascot">Mascot animal (A–Z)</option>
+                        <option value="newest">Newest first</option>
+                    </select>
+                </label>
+            </div>
+            <p id="yearbook-status" role="status" aria-live="polite">Loading the class…</p>
+            <div id="yearbook-cards"></div>
+        </section>
+    </main>
+    <div data-include="components/footer.html"></div>
+    <script src="scripts/include_components.js" defer></script>
+</body>
+
+</html>

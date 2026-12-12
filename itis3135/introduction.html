@@ -1,37 +1,49 @@
----
-layout: null
----
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Akshat Kumar | Introduction</title>
-    <link rel="icon" href="hobby/images/favicon.ico" type="image/x-icon">
+    <title>Akshat Kumar's Artistic Koala | ITIS3135 | Introduction</title>
+    <link rel="icon" href="../images/favicon.ico" type="image/x-icon">
     <link rel="stylesheet" href="styles/default.css">
+    <style>
+        h3,
+        figcaption {
+            color: var(--primary);
+        }
+    </style>
     <script src="https://divonbriesen.github.io/teaching/tools/standards-check.js" defer></script>
     <script src="https://lint.page/kit/4d0fe3.js" crossorigin="anonymous"></script>
 </head>
 
 <body>
-    <div id="header"></div>
+    <!-- These divs are include placeholders; data-include points to the shared fragments fetched by the component script. -->
+    <div data-include="components/header.html"></div>
     <main>
-        <h2>Akshat Kumar ~ Astute Koala</h2>
+        <h2>Introduction</h2>
+        <h6>Akshat Kumar | Artistic Koala</h6>
 
-        <h3>Personal Background</h3>
+        <figure>
+            <img src="images/profile.jpg" alt="Akshat Kumar Picture">
+            <figcaption>Akshat Kumar Picture</figcaption>
+        </figure>
+
+        <h3><strong>Personal Background:</strong></h3>
         <p>
             Hey everyone, my name is Akshat Kumar, and I am 21 years old. I transferred here from
             Wake Tech Community College, and this is my second semester here studying computer science.
-            My career goal is to do web development with the use of AI. I enjoy playing the drums,
-            reading novels, and experimenting with gadgets.
+            I enjoy playing the drums, reading novels, and experimenting with gadgets.
         </p>
         <p>
             I am from India, lived in Canada for 6 years and New Jersey for 4 years, and have been
             living in North Carolina for the past 7 years.
         </p>
 
-        <h3>Academic Background</h3>
+        <h3><strong>Professional Background:</strong></h3>
+        <p>My career goal is to work in web development with a focus on AI.</p>
+
+        <h3><strong>Academic Background:</strong></h3>
         <p>Double majoring in Computer Science and Artificial Intelligence, Class of 2027.</p>
 
         <h3>Computer and Work Locations</h3>
@@ -41,31 +53,36 @@ layout: null
             <li><strong>Alternate computer and location:</strong> Computers at the library.</li>
         </ul>
 
-        <h3>Courses I am Taking and Why</h3>
+        <h3><strong>Courses I'm Taking:</strong></h3>
         <ul>
-            <li>
-                <strong>ITIS3135 - Front-end Web Application Development:</strong>
-                To master core web technologies and build modern interactive interfaces.
-            </li>
-            <li>
-                <strong>ITSC3160 - Database Design &amp; Implementation:</strong>
-                To understand how to structure, query, and maintain relational databases for backend applications.
-            </li>
-            <li>
-                <strong>ITAI4160 - Database &amp; Cloud for AI:</strong>
-                To learn scalable data infrastructure and cloud services designed for hosting AI models.
-            </li>
-            <li>
-                <strong>ITAI1600 - AI Literacy for Professional Success:</strong>
-                To gain a foundational understanding of practical AI applications in professional settings.
-            </li>
-            <li>
-                <strong>ITCS3156 - Intro to Machine Learning:</strong>
-                To learn algorithmic foundations and statistical methods behind modern machine learning models.
-            </li>
-            <li>
-                <strong>ITSC3688 - CS &amp; AI: Ethics, Society &amp; Comm:</strong>
-                To examine the social impact and ethical considerations of building autonomous AI systems.
+            <li><strong>Current Courses:</strong>
+                <ol>
+                    <li>
+                        <strong><a href="contract.html">ITIS3135 - Front-end Web Application Development</a>:</strong>
+                        To master core web technologies and build modern interactive interfaces.
+                    </li>
+                    <li>
+                        <strong>ITSC3160 - Database Design &amp; Implementation:</strong>
+                        To understand how to structure, query, and maintain relational databases for backend
+                        applications.
+                    </li>
+                    <li>
+                        <strong>ITAI4160 - Database &amp; Cloud for AI:</strong>
+                        To learn scalable data infrastructure and cloud services designed for hosting AI models.
+                    </li>
+                    <li>
+                        <strong>ITAI1600 - AI Literacy for Professional Success:</strong>
+                        To gain a foundational understanding of practical AI applications in professional settings.
+                    </li>
+                    <li>
+                        <strong>ITCS3156 - Intro to Machine Learning:</strong>
+                        To learn algorithmic foundations and statistical methods behind modern machine learning models.
+                    </li>
+                    <li>
+                        <strong>ITSC3688 - CS &amp; AI: Ethics, Society &amp; Comm:</strong>
+                        To examine the social impact and ethical considerations of building autonomous AI systems.
+                    </li>
+                </ol>
             </li>
         </ul>
 
@@ -74,8 +91,8 @@ layout: null
             <cite>Steve Jobs</cite>
         </blockquote>
     </main>
-    <div id="footer"></div>
-    <script src="components.js" defer></script>
+    <div data-include="components/footer.html"></div>
+    <script src="scripts/include_components.js" defer></script>
 </body>
 
 </html>

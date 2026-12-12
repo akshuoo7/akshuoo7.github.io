@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Comparing image formats, file sizes, and proportions.">
+    <title>Akshat Kumar's Artistic Koala | ITIS3135 | Everything Pictures</title>
+    <link rel="icon" href="../images/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="styles/default.css">
+    <style>
+        .image-gallery figure,
+        .comparison-gallery figure {
+            display: inline-block;
+            vertical-align: top;
+            margin: 12px;
+        }
+
+        .image-gallery figure {
+            width: 180px;
+        }
+
+        .image-gallery img {
+            width: 150px;
+        }
+
+        .comparison-gallery figure {
+            width: 360px;
+        }
+
+        .comparison-gallery img {
+            width: 336px;
+        }
+    </style>
+    <script src="https://divonbriesen.github.io/teaching/tools/standards-check.js" defer></script>
+    <script src="https://lint.page/kit/4d0fe3.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <div data-include="components/header.html"></div>
+    <main>
+        <h2>Everything Pictures</h2>
+        <p>
+            This page compares image formats, pixel dimensions, file sizes, and proportions using a Pexels photo and
+            my phone photo.
+        </p>
+
+        <section>
+            <h3>A Lisbon Ferry Photo from Pexels</h3>
+            <p>
+                I chose this colorful, detailed ferry photo because it shows both the boat and Lisbon's waterfront.
+                It was taken by
+                <a href="https://www.pexels.com/@henrique-baldy-1159969224/" target="_blank" rel="noopener">
+                    Henrique Baldy</a>. The original JPEG is 4032 × 3024 pixels and about 1.81 MB. His Pexels gallery
+                also features Portuguese bridges, city scenes, and coastal views.
+                <a href="https://www.pexels.com/photo/crossing-tagus-river-lisbon-27926305/" target="_blank"
+                    rel="noopener">View the photo on Pexels</a>.
+            </p>
+
+            <article class="image-gallery">
+                <h4>Original and Format Versions</h4>
+                <figure>
+                    <a href="images/crossing-tagus-river-lisbon-27926305@henrique-baldy_pexels.jpg" target="_blank"
+                        rel="noopener">
+                        <img src="images/crossing-tagus-river-lisbon-27926305@henrique-baldy_pexels-preview-800x600.jpg"
+                            alt="Color ferry photograph" width="180" height="135">
+                    </a>
+                    <figcaption>Original JPEG: 4032 × 3024 px, 1.81 MB.</figcaption>
+                </figure>
+                <figure>
+                    <a href="images/crossing-tagus-river-lisbon-27926305@henrique-baldy_pexels.gif" target="_blank"
+                        rel="noopener">
+                        <img src="images/crossing-tagus-river-lisbon-27926305@henrique-baldy_pexels-gif-preview-800x600.gif"
+                            alt="Ferry photograph converted to GIF" width="180" height="135">
+                    </a>
+                    <figcaption>GIF: 4032 × 3024 px, 5.25 MB.</figcaption>
+                </figure>
+                <figure>
+                    <a href="images/crossing-tagus-river-lisbon-27926305@henrique-baldy_pexels-grayscale.jpg"
+                        target="_blank" rel="noopener">
+                        <img src="images/crossing-tagus-river-lisbon-27926305@henrique-baldy_pexels-grayscale-preview-800x600.jpg"
+                            alt="Grayscale ferry photograph" width="180" height="135">
+                    </a>
+                    <figcaption>Grayscale JPEG: 4032 × 3024 px, 1.93 MB.</figcaption>
+                </figure>
+                <figure>
+                    <a href="images/crossing-tagus-river-lisbon-27926305@henrique-baldy_pexels-black-and-white.jpg"
+                        target="_blank" rel="noopener">
+                        <img src="images/crossing-tagus-river-lisbon-27926305@henrique-baldy_pexels-black-and-white-preview-800x600.jpg"
+                            alt="Black-and-white ferry photograph" width="180" height="135">
+                    </a>
+                    <figcaption>Black-and-white JPEG: 4032 × 3024 px, 2.34 MB.</figcaption>
+                </figure>
+            </article>
+
+            <article>
+                <h4>Displaying the Original Smaller</h4>
+                <p>Inline CSS displays the original at 800 × 600 pixels without changing its proportions.</p>
+                <figure>
+                    <!-- This inline CSS demonstrates proportional downsizing of the original photo. -->
+                    <img src="images/crossing-tagus-river-lisbon-27926305@henrique-baldy_pexels.jpg"
+                        alt="Ferry photograph displayed smaller" width="800" height="600"
+                        style="width: 800px; height: auto;">
+                    <figcaption>The source file remains 4032 × 3024 pixels.</figcaption>
+                </figure>
+            </article>
+
+            <article>
+                <h4>Proper Reduction</h4>
+                <p>
+                    This separate 800 × 600 JPEG was resized in an image editor and is about 0.11 MB. Its width and
+                    height attributes reserve the correct space while it loads.
+                </p>
+                <figure>
+                    <img src="images/crossing-tagus-river-lisbon-27926305@henrique-baldy_pexels-800x600.jpg"
+                        alt="Properly resized ferry photograph" width="600" height="450">
+                    <figcaption>The original 4:3 proportions are preserved.</figcaption>
+                </figure>
+            </article>
+
+            <article class="image-gallery">
+                <h4>Changed Proportions</h4>
+                <p>These saved versions stretch the photo by changing one dimension at a time.</p>
+                <figure>
+                    <img src="images/crossing-tagus-river-lisbon-27926305@henrique-baldy_pexels-800x402-height-33-percent-shorter.jpg"
+                        alt="Ferry photograph shortened vertically" width="400" height="201">
+                    <figcaption>800 × 402 px: shorter height.</figcaption>
+                </figure>
+                <figure>
+                    <img src="images/crossing-tagus-river-lisbon-27926305@henrique-baldy_pexels-800x268-height-shortened-again.jpg"
+                        alt="Ferry photograph shortened further vertically" width="400" height="134">
+                    <figcaption>800 × 268 px: height shortened again.</figcaption>
+                </figure>
+                <figure>
+                    <img src="images/crossing-tagus-river-lisbon-27926305@henrique-baldy_pexels-536x600-width-33-percent-shorter.jpg"
+                        alt="Ferry photograph shortened horizontally" width="268" height="300">
+                    <figcaption>536 × 600 px: shorter width.</figcaption>
+                </figure>
+                <figure>
+                    <img src="images/crossing-tagus-river-lisbon-27926305@henrique-baldy_pexels-359x600-width-shortened-again.jpg"
+                        alt="Ferry photograph shortened further horizontally" width="180" height="300">
+                    <figcaption>359 × 600 px: width shortened again.</figcaption>
+                </figure>
+            </article>
+
+            <article class="comparison-gallery">
+                <h4>Enlarging a Small Image</h4>
+                <p>
+                    Both images are displayed at the same width; the 200 × 150 version has fewer pixels and looks
+                    softer.
+                </p>
+                <figure>
+                    <img src="images/crossing-tagus-river-lisbon-27926305@henrique-baldy_pexels-800x600.jpg"
+                        alt="800 by 600 ferry image displayed at the same size" width="600" height="450">
+                    <figcaption>800 × 600 source.</figcaption>
+                </figure>
+                <figure>
+                    <img src="images/crossing-tagus-river-lisbon-27926305@henrique-baldy_pexels-200x150.jpg"
+                        alt="200 by 150 ferry image enlarged to the same size" width="600" height="450">
+                    <figcaption>200 × 150 source enlarged.</figcaption>
+                </figure>
+            </article>
+        </section>
+
+        <hr>
+
+        <section>
+            <h3>My Face with a Round Drum Pad</h3>
+            <p>
+                I chose this portrait because the round red drum pad beside my face contrasts with human proportions.
+                I took it on my phone; the original file stores 3088 × 2316 pixels. It is about 1.68 MB.
+            </p>
+
+            <article class="image-gallery">
+                <h4>Original and Format Versions</h4>
+                <figure>
+                    <a href="images/my-face-with-drum-pad@akshatkumar-original.jpg" target="_blank" rel="noopener">
+                        <img src="images/my-face-with-drum-pad@akshatkumar-original-preview.jpg"
+                            alt="Akshat holding a round red drum pad beside his face" width="180" height="240">
+                    </a>
+                    <figcaption>Unchanged phone original: 3088 × 2316 px, portrait orientation, 1.68 MB.</figcaption>
+                </figure>
+                <figure>
+                    <a href="images/my-face-with-drum-pad@akshatkumar.gif" target="_blank" rel="noopener">
+                        <img src="images/my-face-with-drum-pad@akshatkumar-gif-preview.jpg"
+                            alt="Portrait converted to GIF" width="180" height="240">
+                    </a>
+                    <figcaption>GIF: 2316 × 3088 px, 3.57 MB.</figcaption>
+                </figure>
+                <figure>
+                    <a href="images/my-face-with-drum-pad@akshatkumar-grayscale.jpg" target="_blank" rel="noopener">
+                        <img src="images/my-face-with-drum-pad@akshatkumar-grayscale-preview.jpg"
+                            alt="Grayscale portrait" width="180" height="240">
+                    </a>
+                    <figcaption>Grayscale JPEG: 2316 × 3088 px, 1.56 MB.</figcaption>
+                </figure>
+                <figure>
+                    <a href="images/my-face-with-drum-pad@akshatkumar-black-and-white.jpg" target="_blank"
+                        rel="noopener">
+                        <img src="images/my-face-with-drum-pad@akshatkumar-black-and-white-preview.jpg"
+                            alt="Black-and-white portrait" width="180" height="240">
+                    </a>
+                    <figcaption>Black-and-white JPEG: 2316 × 3088 px, 0.59 MB.</figcaption>
+                </figure>
+            </article>
+
+            <article>
+                <h4>Displaying the Original Smaller</h4>
+                <p>Inline CSS displays the oriented photo at 600 × 800 pixels without changing its proportions.</p>
+                <figure>
+                    <!-- This inline CSS demonstrates proportional downsizing of the portrait. -->
+                    <img src="images/my-face-with-drum-pad@akshatkumar.jpg"
+                        alt="Portrait displayed smaller with the round drum pad" width="600" height="800"
+                        style="width: 600px; height: auto;">
+                    <figcaption>The full-resolution photo is only resized for display; its pixel data is unchanged.
+                    </figcaption>
+                </figure>
+            </article>
+
+            <article>
+                <h4>Proper Reduction</h4>
+                <p>
+                    This separate JPEG was resized to 600 × 800 pixels and is about 0.07 MB. Its width and height
+                    attributes reserve the correct space while it loads.
+                </p>
+                <figure>
+                    <img src="images/my-face-with-drum-pad@akshatkumar-600x800.jpg" alt="Properly resized portrait"
+                        width="300" height="400">
+                    <figcaption>The original portrait proportions are preserved.</figcaption>
+                </figure>
+            </article>
+
+            <article class="image-gallery">
+                <h4>Changed Proportions</h4>
+                <p>These saved versions stretch the photo by changing one dimension at a time.</p>
+                <figure>
+                    <img src="images/my-face-with-drum-pad@akshatkumar-600x536.jpg" alt="Portrait shortened vertically"
+                        width="600" height="536">
+                    <figcaption>600 × 536 px: shorter height.</figcaption>
+                </figure>
+                <figure>
+                    <img src="images/my-face-with-drum-pad@akshatkumar-600x359.jpg"
+                        alt="Portrait shortened further vertically" width="600" height="359">
+                    <figcaption>600 × 359 px: height shortened again.</figcaption>
+                </figure>
+                <figure>
+                    <img src="images/my-face-with-drum-pad@akshatkumar-402x800.jpg" alt="Portrait narrowed horizontally"
+                        width="402" height="800">
+                    <figcaption>402 × 800 px: shorter width.</figcaption>
+                </figure>
+                <figure>
+                    <img src="images/my-face-with-drum-pad@akshatkumar-269x800.jpg"
+                        alt="Portrait narrowed further horizontally" width="269" height="800">
+                    <figcaption>269 × 800 px: width shortened again.</figcaption>
+                </figure>
+            </article>
+
+            <article class="comparison-gallery">
+                <h4>Enlarging a Small Image</h4>
+                <p>
+                    The 150 × 200 copy has fewer pixels and looks softer when shown at the same size as the resized
+                    photo.
+                </p>
+                <figure>
+                    <img src="images/my-face-with-drum-pad@akshatkumar-600x800.jpg"
+                        alt="600 by 800 portrait displayed at the same size" width="300" height="400">
+                    <figcaption>600 × 800 source.</figcaption>
+                </figure>
+                <figure>
+                    <img src="images/my-face-with-drum-pad@akshatkumar-150x200.jpg"
+                        alt="150 by 200 portrait enlarged to the same size" width="300" height="400">
+                    <figcaption>150 × 200 source enlarged.</figcaption>
+                </figure>
+            </article>
+        </section>
+
+    </main>
+    <div data-include="components/footer.html"></div>
+    <script src="scripts/include_components.js" defer></script>
+</body>
+
+</html>

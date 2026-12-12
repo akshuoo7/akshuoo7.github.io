@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Akshat Kumar's Artistic Koala | ITIS3135 | Inventory App</title>
+    <link rel="icon" href="../images/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="styles/default.css">
+    <script src="https://divonbriesen.github.io/teaching/tools/standards-check.js" defer></script>
+    <script src="https://lint.page/kit/4d0fe3.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <!-- These divs are include placeholders; data-include points to the shared fragments fetched by the component script. -->
+    <div data-include="components/header.html"></div>
+
+    <main>
+        <h2>Inventory App</h2>
+        <p>
+            Welcome to the Artistic Koala Creative Studio inventory.
+            Below is a list of our available art supplies, including
+            their categories, quantities, and prices.
+        </p>
+
+        <table>
+            <caption>Current Inventory</caption>
+
+            <thead>
+                <tr>
+                    <th scope="col">Image</th>
+                    <th scope="col">Item</th>
+                    <th scope="col">Category</th>
+                    <th scope="col">Quantity</th>
+                    <th scope="col">Unit Price</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>
+                        <img src="images/watercolor-paint.jpeg" alt="Watercolor paint set" width="100">
+                    </td>
+                    <td>Watercolor Paint Set</td>
+                    <td>Paint</td>
+                    <td>24</td>
+                    <td>$19.99</td>
+                </tr>
+
+                <tr>
+                    <td>
+                        <img src="images/paint-brushes.png" alt="Artist paint brushes" width="100">
+                    </td>
+                    <td>Artist Paint Brushes</td>
+                    <td>Brushes</td>
+                    <td>12</td>
+                    <td>$34.50</td>
+                </tr>
+
+                <tr>
+                    <td>
+                        <img src="images/sketchbook.jpeg" alt="Artist sketchbook" width="100">
+                    </td>
+                    <td>Drawing Sketchbook</td>
+                    <td>Sketchbooks</td>
+                    <td>40</td>
+                    <td>$4.25</td>
+                </tr>
+
+                <tr>
+                    <td>
+                        <img src="images/colored-pencils.jpeg" alt="Colored pencil set" width="100">
+                    </td>
+                    <td>Colored Pencil Set</td>
+                    <td>Pencils</td>
+                    <td>18</td>
+                    <td>$12.99</td>
+                </tr>
+
+                <tr>
+                    <td>
+                        <img src="images/canvas.jpeg" alt="Blank painting canvas" width="100">
+                    </td>
+                    <td>Painting Canvas</td>
+                    <td>Canvas</td>
+                    <td>15</td>
+                    <td>$8.75</td>
+                </tr>
+
+                <tr>
+                    <td>
+                        <img src="images/art-kit.jpeg" alt="Beginner art supply kit" width="100">
+                    </td>
+                    <td>Beginner Art Kit</td>
+                    <td>Art Kits</td>
+                    <td>10</td>
+                    <td>$29.99</td>
+                </tr>
+            </tbody>
+        </table>
+    </main>
+
+    <div data-include="components/footer.html"></div>
+    <script src="scripts/include_components.js" defer></script>
+</body>
+
+</html>

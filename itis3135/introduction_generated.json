@@ -1,0 +1,91 @@
+{
+    "firstName": "Akshat",
+    "middleName": "",
+    "nickname": "",
+    "lastName": "Kumar",
+    "acknowledgment": "I understand that this is a public introduction and have included only information I am comfortable sharing.",
+    "acknowledgmentDate": "December 11, 2026",
+    "prettyNameDivider": "|",
+    "adjectives": "Artistic",
+    "animal": "Koala",
+    "img": "images/profile.jpg",
+    "pictureAlt": "Akshat Kumar Picture",
+    "caption": "Akshat Kumar Picture",
+    "personalInfo": {
+        "statement": "Hey everyone, my name is Akshat Kumar, and I am 21 years old. I transferred here from Wake Tech Community College, and this is my second semester here studying computer science. I enjoy playing the drums, reading novels, and experimenting with gadgets.",
+        "personalBackground": "I am from India, lived in Canada for 6 years and New Jersey for 4 years, and have been living in North Carolina for the past 7 years.",
+        "professionalBackground": "My career goal is to work in web development with a focus on AI.",
+        "academicBackground": "Double majoring in Computer Science and Artificial Intelligence, Class of 2027.",
+        "primaryWorkComputer": "MacBook Pro running macOS Sonoma 14.4.1.",
+        "primaryWorkLocation": "Home desk setup.",
+        "alternateComputerLocation": "Computers at the library."
+    },
+    "courses": [
+        {
+            "department": "ITIS",
+            "courseNumber": "3135",
+            "courseTitle": "Front-end Web Application Development",
+            "reasonForTaking": "To master core web technologies and build modern interactive interfaces."
+        },
+        {
+            "department": "ITSC",
+            "courseNumber": "3160",
+            "courseTitle": "Database Design & Implementation",
+            "reasonForTaking": "To understand how to structure, query, and maintain relational databases for backend applications."
+        },
+        {
+            "department": "ITAI",
+            "courseNumber": "4160",
+            "courseTitle": "Database & Cloud for AI",
+            "reasonForTaking": "To learn scalable data infrastructure and cloud services designed for hosting AI models."
+        },
+        {
+            "department": "ITAI",
+            "courseNumber": "1600",
+            "courseTitle": "AI Literacy for Professional Success",
+            "reasonForTaking": "To gain a foundational understanding of practical AI applications in professional settings."
+        },
+        {
+            "department": "ITCS",
+            "courseNumber": "3156",
+            "courseTitle": "Intro to Machine Learning",
+            "reasonForTaking": "To learn algorithmic foundations and statistical methods behind modern machine learning models."
+        },
+        {
+            "department": "ITSC",
+            "courseNumber": "3688",
+            "courseTitle": "CS & AI: Ethics, Society & Comm",
+            "reasonForTaking": "To examine the social impact and ethical considerations of building autonomous AI systems."
+        }
+    ],
+    "quote": "Sometimes life hits you in the head with a brick. Don’t lose faith.",
+    "quoteAuthor": "Steve Jobs",
+    "funnyItem": "",
+    "somethingToShare": "",
+    "footerLinks": [
+        {
+            "label": "CLT Web",
+            "url": "https://webpages.charlotte.edu/akumar59/"
+        },
+        {
+            "label": "GitHub.io",
+            "url": "https://akshuoo7.github.io/"
+        },
+        {
+            "label": "GitHub",
+            "url": "https://github.com/akshuoo7"
+        },
+        {
+            "label": "freeCodeCamp",
+            "url": "https://www.freecodecamp.org/"
+        },
+        {
+            "label": "Codecademy",
+            "url": "https://www.codecademy.com/"
+        },
+        {
+            "label": "LinkedIn",
+            "url": "https://www.linkedin.com/in/akshat-k-3ab1ab236/"
+        }
+    ]
+}

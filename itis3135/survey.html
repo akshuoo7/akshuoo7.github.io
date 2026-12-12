@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Akshat Kumar's Artistic Koala | ITIS3135 | Survey Form</title>
+    <link rel="icon" href="../images/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="styles/default.css">
+    <script src="https://divonbriesen.github.io/teaching/tools/standards-check.js" defer></script>
+    <script src="https://lint.page/kit/4d0fe3.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <!-- These divs are include placeholders; data-include points to the shared fragments fetched by the component script. -->
+    <div data-include="components/header.html"></div>
+
+    <main>
+        <h2>Survey Form</h2>
+        <p>
+            Welcome to Artistic Koala Creative Studio!
+            We would love to learn more about your creative interests
+            and the types of art workshops you enjoy.
+        </p>
+
+        <form action="#" method="post">
+
+            <fieldset>
+                <legend>Personal Information</legend>
+
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" name="name" required>
+
+                <br><br>
+
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" name="email" required>
+            </fieldset>
+
+            <br>
+
+            <fieldset>
+                <legend>Creative Interests</legend>
+
+                <p>What activities interest you?</p>
+
+                <input type="checkbox" id="painting" name="interests" value="painting">
+                <label for="painting">Painting</label><br>
+
+                <input type="checkbox" id="drawing" name="interests" value="drawing">
+                <label for="drawing">Drawing</label><br>
+
+                <input type="checkbox" id="photography" name="interests" value="photography">
+                <label for="photography">Photography</label><br>
+
+                <input type="checkbox" id="digital" name="interests" value="digital-art">
+                <label for="digital">Digital Art</label><br>
+
+                <input type="checkbox" id="crafts" name="interests" value="crafts">
+                <label for="crafts">DIY Crafts</label>
+            </fieldset>
+
+            <br>
+
+            <fieldset>
+                <legend>Favorite Art Style</legend>
+
+                <label for="art-style">Choose your favorite style:</label>
+
+                <select id="art-style" name="art-style">
+                    <option value="">Select an art style</option>
+                    <option value="abstract">Abstract Art</option>
+                    <option value="realism">Realism</option>
+                    <option value="watercolor">Watercolor</option>
+                    <option value="minimalist">Minimalist</option>
+                    <option value="impressionism">Impressionism</option>
+                    <option value="cartoon">Cartoon and Illustration</option>
+                </select>
+            </fieldset>
+
+            <br>
+
+            <fieldset>
+                <legend>Art Experience</legend>
+
+                <p>How would you describe your experience?</p>
+
+                <input type="radio" id="beginner" name="experience" value="beginner" required>
+                <label for="beginner">Beginner</label><br>
+
+                <input type="radio" id="intermediate" name="experience" value="intermediate">
+                <label for="intermediate">Intermediate</label><br>
+
+                <input type="radio" id="advanced" name="experience" value="advanced">
+                <label for="advanced">Advanced</label><br>
+
+                <input type="radio" id="professional" name="experience" value="professional">
+                <label for="professional">Professional</label>
+            </fieldset>
+
+            <br>
+
+            <fieldset>
+                <legend>Preferred Workshops</legend>
+
+                <p>Which workshops would you like to attend?</p>
+
+                <input type="checkbox" id="watercolor-workshop" name="workshops" value="watercolor">
+                <label for="watercolor-workshop">Watercolor Painting</label><br>
+
+                <input type="checkbox" id="acrylic" name="workshops" value="acrylic">
+                <label for="acrylic">Acrylic Painting</label><br>
+
+                <input type="checkbox" id="drawing-workshop" name="workshops" value="drawing">
+                <label for="drawing-workshop">Drawing Fundamentals</label><br>
+
+                <input type="checkbox" id="digital-workshop" name="workshops" value="digital">
+                <label for="digital-workshop">Digital Art</label><br>
+
+                <input type="checkbox" id="craft-workshop" name="workshops" value="crafts">
+                <label for="craft-workshop">Creative Crafts</label>
+            </fieldset>
+
+            <br>
+
+            <fieldset>
+                <legend>Additional Comments</legend>
+
+                <label for="comments">Any suggestions or ideas?</label><br>
+
+                <textarea id="comments" name="comments" rows="4" cols="40"
+                    placeholder="Share your thoughts here..."></textarea>
+            </fieldset>
+
+            <br>
+
+            <button type="submit">Submit Survey</button>
+            <button type="reset">Clear Form</button>
+
+        </form>
+
+    </main>
+
+    <div data-include="components/footer.html"></div>
+    <script src="scripts/include_components.js" defer></script>
+</body>
+
+</html>

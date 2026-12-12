@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Artistic Koala Creative Studio brings together six koala artists offering painting, illustration, photography, digital design, handmade art, and original music.">
+    <title>Artistic Koala Creative Studio | Meet Our Six Artists</title>
+    <link rel="icon" href="../images/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="styles/default.css">
+    <script src="https://divonbriesen.github.io/teaching/tools/standards-check.js" defer></script>
+    <script src="https://lint.page/kit/4d0fe3.js" crossorigin="anonymous"></script>
+    <script src="scripts/components.js" defer></script>
+</head>
+<body>
+    <!-- These divs mount components/header.html and components/footer.html; classes and ids mark reusable layout/carousel hooks, while spans label short details. -->
+    <div id="header" data-component="components/header.html"></div>
+    <main>
+        <h2>Meet Our Six Artists</h2>
+        <p class="eyebrow">Artistic Koala Creative Studio</p>
+
+        <p>Meet the six specialists behind the studio. Use the controls to browse each koala and learn about their creative work.</p>
+        <section class="section-heading" aria-labelledby="artist-carousel-heading">
+            <h3 id="artist-carousel-heading">Meet the Creative Team</h3>
+            <div class="artist-carousel" data-artist-carousel role="region" aria-roledescription="carousel" aria-labelledby="artist-carousel-heading">
+                <div class="artist-viewport">
+                    <div class="artist-track" id="artist-track">
+                        <article id="picasso" class="card artist-slide" aria-roledescription="slide" aria-label="1 of 6">
+                            <img src="images/picasso-koala-3.png" alt="Picasso Koala painting a colorful canvas">
+                            <div class="card-content">
+                                <h3>Picasso Koala</h3>
+                                <span class="pill">Painter</span>
+                                <p>Picasso creates vivid canvas paintings, portraits, and custom artwork. He loves bold colors and turns a customer's favorite themes or memories into one-of-a-kind pieces. His signature skill is Color Explosion.</p>
+                            </div>
+                        </article>
+                        <article id="sketchy" class="card artist-slide" aria-roledescription="slide" aria-label="2 of 6">
+                            <img src="images/sketchy-koala-3.png" alt="Sketchy Koala drawing">
+                            <div class="card-content">
+                                <h3>Sketchy Koala</h3>
+                                <span class="pill">Illustrator</span>
+                                <p>Sketchy draws portraits, pet art, greeting cards, and posters, often starting with an idea or reference photo. Patient and observant, Sketchy adds expressive details to every piece. Their signature skill is Perfect Sketch.</p>
+                            </div>
+                        </article>
+                        <article id="flash" class="card artist-slide" aria-roledescription="slide" aria-label="3 of 6">
+                            <img src="images/flash-koala-3.png" alt="Flash Koala taking a photograph">
+                            <div class="card-content">
+                                <h3>Flash Koala</h3>
+                                <span class="pill">Photographer</span>
+                                <p>Flash photographs people, products, and places for portraits, small-business collections, and prints. Flash enjoys catching candid moments and experimenting with light. The signature skill, Perfect Capture, is all about finding the right moment.</p>
+                            </div>
+                        </article>
+                        <article id="pixel" class="card artist-slide" aria-roledescription="slide" aria-label="4 of 6">
+                            <img src="images/pixel-koala-3.png" alt="Pixel Koala creating digital artwork">
+                            <div class="card-content">
+                                <h3>Pixel Koala</h3>
+                                <span class="pill">Digital Designer</span>
+                                <p>Pixel designs logos, social graphics, posters, and digital illustrations. Pixel brings together color, type, and layout so a project has a clear, consistent look. The signature skill is Pixel Power.</p>
+                            </div>
+                        </article>
+                        <article id="crafty" class="card artist-slide" aria-roledescription="slide" aria-label="5 of 6">
+                            <img src="images/crafty-koala-3.png" alt="Crafty Koala making a handmade creation">
+                            <div class="card-content">
+                                <h3>Crafty Koala</h3>
+                                <span class="pill">Maker</span>
+                                <p>Crafty makes pottery, small sculptures, ornaments, and decorative gifts by hand. Crafty enjoys working with different materials and textures, and can personalize select pieces. The signature skill is Creative Build.</p>
+                            </div>
+                        </article>
+                        <article id="melody" class="card artist-slide" aria-roledescription="slide" aria-label="6 of 6">
+                            <img src="images/melody-koala-3.png" alt="Melody Koala playing guitar">
+                            <div class="card-content">
+                                <h3>Melody Koala</h3>
+                                <span class="pill">Composer</span>
+                                <p>Melody composes original tunes, intro sounds, and background music for videos, presentations, and creative projects. Melody builds each piece around the mood of the project and often starts with a guitar melody. The signature skill is Melody Blast.</p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+                <div class="carousel-controls">
+                    <button class="carousel-button" type="button" data-artist-previous aria-controls="artist-track" aria-label="Show previous artist">Previous</button>
+                    <span class="carousel-status" data-artist-status aria-live="polite">1 of 6</span>
+                    <button class="carousel-button" type="button" data-artist-next aria-controls="artist-track" aria-label="Show next artist">Next</button>
+                </div>
+            </div>
+        </section>
+
+    </main>
+    <div id="footer" data-component="components/footer.html"></div>
+    <script src="scripts/artist-carousel.js" defer></script>
+</body>
+</html>
