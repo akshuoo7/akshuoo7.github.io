@@ -31,9 +31,9 @@ header, footer { max-width: 1400px; margin: 0 auto; }
     justify-content: space-between;
     gap: 1.5rem;
     padding: 1rem max(5vw, 1.25rem);
-    background: var(--navy);
+    background: linear-gradient(135deg, #7a0918, #b51228);
     color: var(--cream);
-    border-bottom: 5px solid var(--gold);
+    border-bottom: 5px solid #ff4d5f;
 }
 .brand-name {
     display: flex;
@@ -52,7 +52,7 @@ header, footer { max-width: 1400px; margin: 0 auto; }
     border-radius: 999px; font-family: Arial, sans-serif; font-size: .88rem;
 }
 .main-navigation a:hover, .main-navigation a:focus, .main-navigation a[aria-current="page"] {
-    background: var(--coral); color: var(--navy);
+    background: #ff4d5f; color: #ffffff;
 }
 .menu-toggle { display: none; }
 main { width: min(1120px, 90%); margin: 0 auto; padding: 2.5rem 0 4rem; }
@@ -121,7 +121,7 @@ p { max-width: 76ch; }
     content: counter(step); position: absolute; left: 1rem; top: .85rem; width: 2rem; height: 2rem;
     display: grid; place-items: center; border-radius: 50%; background: var(--coral); color: var(--navy); font-weight: bold;
 }
-.site-footer { background: var(--navy); color: var(--cream); padding: 2rem max(5vw, 1.25rem) 1rem; border-top: 5px solid var(--gold); }
+.site-footer { background: linear-gradient(135deg, #7a0918, #b51228); color: var(--cream); padding: 2rem max(5vw, 1.25rem) 1rem; border-top: 5px solid #ff4d5f; }
 .footer-tagline, .footer-credit { max-width: 1120px; margin: .5rem auto; }
 .copyright { max-width: 1120px; margin: 1.5rem auto 0; padding-top: 1rem; border-top: 1px solid #657096; color: #d8dbea; font: .8rem Arial, sans-serif; }
 .visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }

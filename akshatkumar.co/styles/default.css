@@ -1,0 +1,182 @@
+        /* Color palette: your five Coolors colors */
+        :root {
+            --mint: #5DFDCB;
+            --sky-blue: #7CC6FE;
+            --cloud: #F4FAFF;
+            --lavender: #8789C0;
+            --ink: #08090A;
+        }
+
+        /* General page styling */
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            max-width: 1200px;
+            /* Or whatever maximum width you prefer, e.g., 960px */
+            margin: 0 auto;
+            padding: 0 1rem;
+            /* Optional: adds a little side padding so text doesn't touch the browser edges */
+        }
+
+        header {
+            background-color: var(--ink);
+            color: var(--cloud);
+            padding: 2rem 8%;
+            border-bottom: 5px solid var(--mint);
+        }
+
+        header section {
+            display: flex;
+            align-items: center;
+            gap: 1.25rem;
+        }
+
+        header svg {
+            flex-shrink: 0;
+            width: 76px;
+            height: 76px;
+        }
+
+        h1 {
+            margin: 0;
+            font-size: clamp(1.8rem, 4vw, 3rem);
+            line-height: 1.2;
+        }
+
+        header p {
+            margin-bottom: 0;
+            color: var(--sky-blue);
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            font-size: 0.85rem;
+        }
+
+        main {
+            width: min(100% - 2rem, 1000px);
+            margin: 0 auto;
+            padding: 3rem 0;
+        }
+
+        h2 {
+            color: var(--ink);
+            font-size: 2rem;
+            margin-top: 0;
+        }
+
+        h3 {
+            color: var(--ink);
+            margin-bottom: 0.5rem;
+        }
+
+        .intro {
+            border-left: 6px solid var(--lavender);
+            padding: 0.5rem 1.5rem;
+            margin-bottom: 2.5rem;
+        }
+
+        .intro strong {
+            color: #484A83;
+        }
+
+        .services {
+            background-color: var(--ink);
+            color: var(--cloud);
+            padding: 2rem;
+            border-radius: 14px;
+            margin: 2rem 0;
+        }
+
+        .box-heading {
+            color: var(--mint);
+            margin-top: 0;
+        }
+
+        .services ul {
+            padding-left: 1.5rem;
+        }
+
+        .services li {
+            padding: 0.25rem 0;
+        }
+
+        .services li::marker {
+            color: var(--mint);
+            content: "✦  ";
+        }
+
+        .client-section {
+            background-color: var(--sky-blue);
+            padding: 1.5rem 2rem;
+            border-radius: 14px;
+            margin: 2rem 0;
+        }
+
+        .contact {
+            border: 2px solid var(--lavender);
+            border-radius: 14px;
+            padding: 1.5rem 2rem;
+            margin-top: 2rem;
+        }
+
+        address {
+            font-style: normal;
+        }
+
+        a {
+            color: #34366F;
+            font-weight: bold;
+            overflow-wrap: anywhere;
+        }
+
+        a:hover {
+            color: #145A46;
+            text-decoration-thickness: 3px;
+        }
+
+        a:focus-visible {
+            outline: 3px solid var(--lavender);
+            outline-offset: 4px;
+        }
+
+        footer {
+            background-color: var(--ink);
+            color: var(--cloud);
+            text-align: center;
+            padding: 1.5rem;
+            border-top: 5px solid var(--mint);
+        }
+
+        footer p {
+            margin: 0.25rem 0;
+        }
+
+        footer a {
+            color: var(--mint);
+        }
+
+        footer a:hover {
+            color: var(--sky-blue);
+        }
+
+        @media (max-width: 480px) {
+            header {
+                padding: 1.5rem 1rem;
+            }
+
+            header section {
+                gap: 0.75rem;
+            }
+
+            header svg {
+                width: 56px;
+                height: 56px;
+            }
+
+            .services,
+            .client-section,
+            .contact {
+                padding: 1.25rem;
+            }
+        }

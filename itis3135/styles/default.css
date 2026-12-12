@@ -1,14 +1,14 @@
 /* 1. CSS Variables */
 :root {
-    --background: #f3f7fa;
-    --surface: #ffe8ba;
-    --primary: #142d4e;
-    --secondary: #087f8c;
-    --accent: #e7a23b;
-    --text: #263746;
-    --muted: #607184;
-    --border: #d5e0e8;
-    --shadow: 0 4px 16px rgba(20, 45, 78, 0.08);
+    --background: #1b0909;
+    --surface: #fff4f1;
+    --primary: #b51228;
+    --secondary: #7a0918;
+    --accent: #ff4d5f;
+    --text: #321113;
+    --muted: #76585a;
+    --border: #e9bcc1;
+    --shadow: 0 8px 24px rgba(181, 18, 40, 0.16);
 }
 
 /* 2. Global Reset */
@@ -23,7 +23,7 @@ html {
 body {
     max-width: 1200px;
     margin: 0 auto;
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: "Trebuchet MS", "Gill Sans", sans-serif;
     font-size: 16px;
     line-height: 1.7;
     color: var(--text);
@@ -32,12 +32,12 @@ body {
 
 /* 3. Header */
 header {
-    background-color: var(--primary);
-    /* White text contrasts with the dark blue header. */
+    background: linear-gradient(135deg, var(--secondary), var(--primary));
     color: #ffffff;
     padding: 12px 16px;
     text-align: center;
-    border-bottom: 5px solid var(--secondary);
+    border-bottom: 5px solid var(--accent);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.28);
 }
 
 .brand {
@@ -53,7 +53,7 @@ header {
 }
 
 .tagline {
-    color: #9fe5e5;
+    color: #ffd8dc;
 }
 
 /* 4. Navigation */
@@ -78,7 +78,8 @@ nav a {
 }
 
 nav a:hover {
-    background-color: var(--secondary);
+    background-color: var(--accent);
+    color: #ffffff;
 }
 
 nav a:focus-visible {
@@ -92,8 +93,9 @@ main {
     margin: 36px auto;
     padding: 32px;
     background-color: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 12px;
+    border: 2px solid var(--accent);
+    border-left-width: 10px;
+    border-radius: 4px;
     box-shadow: var(--shadow);
 }
 
@@ -104,13 +106,13 @@ h2 {
     margin-top: 0;
     margin-bottom: 20px;
     padding-bottom: 12px;
-    border-bottom: 3px solid var(--secondary);
-    font-family: Georgia, "Trebuchet MS", sans-serif;
+    border-bottom: 3px solid var(--accent);
+    font-family: Georgia, "Times New Roman", serif;
 
 }
 
 h3 {
-    color: var(--secondary);
+    color: var(--primary);
     margin-top: 30px;
     margin-bottom: 12px;
     font-size: 1.3rem;
@@ -238,11 +240,10 @@ button:focus-visible {
 /* 10. Footer */
 footer {
     padding: 24px 20px;
-    background-color: var(--primary);
-    /* White text contrasts with the dark blue footer. */
+    background: linear-gradient(135deg, var(--secondary), var(--primary));
     color: #ffffff;
     text-align: center;
-    border-bottom: 5px solid var(--secondary);
+    border-top: 5px solid var(--accent);
     margin-top: 40px;
 }
 
@@ -271,7 +272,7 @@ footer p {
 }
 
 footer a {
-    color: #9fe5e5;
+    color: #ffd8dc;
     font-weight: 600;
 }
 
